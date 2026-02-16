@@ -1,0 +1,63 @@
+<template>
+
+    <!-- TOP BLUE STRIP -->
+    <div class="top-bar"></div>
+
+    <!-- MAIN WRAPPER WITH BACKGROUND -->
+    <div class="login-wrapper" style={backgroundStyle}>
+
+        <div class="login-card">
+
+            <!-- LOGO -->
+            <div class="logo-section">
+                <img src={logoUrl} alt="Aurion Logo" class="logo"/>
+            </div>
+
+            <!-- Username -->
+            <label class="field-label">Username</label>
+            <lightning-input
+                variant="label-hidden"
+                type="text"
+                placeholder="Username"
+                value={username}
+                onchange={handleUsername}>
+            </lightning-input>
+
+            <!-- Password -->
+            <label class="field-label">Password</label>
+            <lightning-input
+                variant="label-hidden"
+                type="password"
+                placeholder="Password"
+                value={password}
+                onchange={handlePassword}>
+            </lightning-input>
+
+            <!-- Forgot Password -->
+            <div class="forgot-password">
+                <span class="forgot-link" onclick={handleForgot}>
+                    Forgot your password?
+                </span>
+            </div>
+
+            <!-- Login Button -->
+            <button class="login-button" onclick={handleLogin}>
+                Login
+            </button>
+
+            <!-- ERROR -->
+            <template if:true={showError}>
+                <p class="error-msg">Invalid Username or Password</p>
+            </template>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div>Copyright © 2024 Aurion Biotech, Inc. All Rights Reserved.</div>
+        <div>Support Line: 1-800-555-5555</div>
+    </footer>
+
+</template>

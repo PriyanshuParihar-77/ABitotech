@@ -1,0 +1,57 @@
+<template>
+
+    <template if:true={showHeader}>
+
+        <header class="header">
+
+            <!-- LOGO -->
+            <div class="logo-section">
+                <img src={logoUrl} class="logo"/>
+            </div>
+
+            <!-- NAV -->
+            <nav class="nav">
+                <a class="nav-item" onclick={goHome}>Home</a>
+                <a class="nav-item" onclick={goEnrollment}>Enrollment</a>
+                <!-- <a class="nav-item" onclick={goTasks}>Tasks</a> -->
+                <a class="nav-item" onclick={goResources}>Resources</a>
+                <!-- <a class="nav-item" onclick={goAnalytics}>Analytics</a> -->
+            </nav>
+
+            <!-- RIGHT SIDE -->
+            <div class="right">
+
+                <div class="search-wrapper">
+
+                    <input
+                        class="search"
+                        placeholder="Search"
+                        onkeyup={handleSearch}
+                    />
+
+                    <lightning-icon
+                        icon-name="utility:search"
+                        size="x-small"
+                        class="search-icon">
+                    </lightning-icon>
+
+                </div>
+
+                <div class="profile">
+
+                    <img src={profilePhoto} class="avatar"/>
+
+                    <div class="profile-text">
+                        <div class="welcome">Welcome, Toseef</div>
+                        <div class="sitename">Sitename</div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+    </template>
+
+</template>
